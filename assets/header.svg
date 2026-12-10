@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-labelledby="t d">
+<title id="t">Dilip Singh Thakur</title><desc id="d">Data engineering, software engineering and artificial intelligence</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080e1c"/><stop offset="1" stop-color="#14243d"/></linearGradient><linearGradient id="accent"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#334155" stroke-opacity=".26"/></pattern></defs>
+<rect width="1000" height="300" rx="22" fill="url(#bg)"/><rect width="1000" height="300" rx="22" fill="url(#grid)"/><rect x="34" y="32" width="932" height="236" rx="15" fill="#0b1220" fill-opacity=".78" stroke="#334155"/>
+<g font-family="monospace" fill="#94a3b8" font-size="15"><text x="64" y="65">PROFILE / ENGINEERING</text><text x="936" y="65" text-anchor="end">01 — BUILD / LEARN</text></g>
+<path d="M64 84H936" stroke="#334155"/><rect x="64" y="112" width="7" height="79" rx="3" fill="url(#accent)"/>
+<text x="88" y="152" font-family="Arial,sans-serif" font-weight="700" font-size="48" fill="#f1f5f9">Dilip Singh Thakur</text>
+<text x="90" y="185" font-family="Arial,sans-serif" font-size="20" fill="#a5d8fa">Data Engineering / Software / Artificial Intelligence</text>
+<g fill="none" stroke="url(#accent)" stroke-width="2" opacity=".85"><path d="M800 111h37l22 25h48M800 151h51l25 25h31M800 191h37l22-25h48"/><circle cx="800" cy="111" r="4"/><circle cx="800" cy="151" r="4"/><circle cx="800" cy="191" r="4"/><circle cx="907" cy="136" r="4"/><circle cx="907" cy="176" r="4"/></g>
+<path d="M90 220H910" stroke="#334155"/><rect x="90" y="219" width="120" height="2" fill="url(#accent)"><animate attributeName="x" values="90;790;90" dur="12s" repeatCount="indefinite"/></rect><text x="90" y="247" font-family="monospace" font-size="14" fill="#94a3b8">Building reliable data systems and intelligent applications.</text></svg>
