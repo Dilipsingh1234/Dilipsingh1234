@@ -1,1 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 90"><rect width="900" height="90" rx="12" fill="#101827"/><text x="30" y="36" font-family="Arial" font-size="19" fill="#67e8f9">Activity statistics</text><text x="30" y="64" font-family="Arial" font-size="15" fill="#cbd5e1">Awaiting the first GitHub Actions refresh.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" role="img" aria-label="GitHub activity and public repository language statistics">
+<rect width="900" height="280" rx="16" fill="#101827"/>
+<g font-family="Arial,sans-serif" fill="#e2e8f0">
+<text x="30" y="36" font-size="15" fill="#67e8f9">CONTRIBUTION ACTIVITY</text>
+<text x="30" y="80" font-size="34" fill="#e2e8f0">25</text>
+<text x="30" y="105" font-size="15" fill="#94a3b8">Contributions</text>
+<text x="325" y="80" font-size="34" fill="#e2e8f0">0</text>
+<text x="325" y="105" font-size="15" fill="#94a3b8">Current streak (days)</text>
+<text x="620" y="80" font-size="34" fill="#e2e8f0">2</text>
+<text x="620" y="105" font-size="15" fill="#94a3b8">Longest streak (days)</text>
+<text x="30" y="145" font-size="15" fill="#67e8f9">TOP LANGUAGES · PUBLIC NON-FORK REPOSITORIES</text>
+<rect x="30.00" y="160" width="705.74" height="12" fill="#38bdf8"/>
+<text x="30" y="200" font-size="15" fill="#38bdf8">Python: 84.0%</text>
+<rect x="735.74" y="160" width="97.20" height="12" fill="#a78bfa"/>
+<text x="315" y="200" font-size="15" fill="#a78bfa">Jupyter Notebook: 11.6%</text>
+<rect x="832.94" y="160" width="18.04" height="12" fill="#34d399"/>
+<text x="600" y="200" font-size="15" fill="#34d399">Cython: 2.1%</text>
+<rect x="850.99" y="160" width="5.95" height="12" fill="#fbbf24"/>
+<text x="30" y="225" font-size="15" fill="#fbbf24">C: 0.7%</text>
+<rect x="856.94" y="160" width="5.84" height="12" fill="#f472b6"/>
+<text x="315" y="225" font-size="15" fill="#f472b6">TypeScript: 0.7%</text>
+<text x="30" y="260" font-size="12" fill="#94a3b8">Updated 2026-12-10 UTC · calendar period shown by GitHub</text>
+</g></svg>
